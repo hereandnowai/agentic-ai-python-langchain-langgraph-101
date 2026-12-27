@@ -1,6 +1,6 @@
 # Agentic AI — Python + LangChain + LangGraph 101
 
-A hands-on training program covering **Python** (8 hours) and **Agentic AI with LangChain & LangGraph** (24 hours). This repository holds the code, notebooks, and exercises built live during the sessions.
+A hands-on training program covering **Python** (8 hours) and **Agentic AI with LangChain & LangGraph** (24 hours). This repository holds the source code and exercises built during the sessions.
 
 ---
 
@@ -24,23 +24,31 @@ cd agentic-ai-python-langchain-langgraph-101
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 
-# Install dependencies (added during the sessions)
-pip install -r requirements.txt
+# Install dependencies
+pip install uv
+uv sync
 ```
 
-Copy `.env.example` to `.env` and add your API keys before running any LLM examples.
+Copy `.env.example` to `.env` and add your own OpenRouter API key before running
+the LLM examples. Never commit `.env` or any other credentials.
 
 ---
 
 ## 🗂️ Repository Layout
 
-Content is added progressively during class. Expect folders such as:
+Content is added progressively during class. The main folders are:
 
 ```
-day-1/             # Python foundations — part 1 + first project
-day-2/             # Python foundations — part 2 + contact book project
-capstone/          # Build-your-own project guide
+day_1_python/      # Python foundations — part 1 + first project
+day_2_python/      # Python foundations — part 2 + contact book project
+day_3_agentic_ai/  # LLM mechanics and tool calling
+day_4_langchain/   # LangChain, vector stores, and RAG
+day_5_langgraph/   # LangGraph building blocks and capstone
+assessments/       # Coding assessment and capstone materials
 ```
+
+The dependency manifest is [pyproject.toml](pyproject.toml), and the committed
+`uv.lock` provides reproducible dependency resolution.
 
 ---
 

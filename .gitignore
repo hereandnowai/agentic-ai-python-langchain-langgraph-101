@@ -29,7 +29,11 @@ ENV/
 .env.*
 !.env.example
 *.key
+*.pem
+*.p12
+*.pfx
 secrets.json
+credentials.json
 
 # Jupyter
 .ipynb_checkpoints/
